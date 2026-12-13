@@ -1,0 +1,12 @@
+.env.local
+.env*.local
+*.log
+.plan-server.log
+.plan-server-error.log
+node_modules/
+cloudflare-deploy/
+edgeone-deploy/
+android/*.apk
+android/*.idsig
+简炼-AI产品经理作品集-V2.pptx
+简炼-AI产品经理作品集-黄梓滔.pdf

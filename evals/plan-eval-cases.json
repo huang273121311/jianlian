@@ -1,0 +1,794 @@
+[
+  {
+    "id": "standard_local-01",
+    "category": "standard_local",
+    "input": "杠铃卧推4组8次60kg",
+    "expected_route": "local",
+    "expected_actions": [
+      {
+        "name": "杠铃卧推",
+        "sets": 4,
+        "group_type": {
+          "normal": 4
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "standard_local-02",
+    "category": "standard_local",
+    "input": "杠铃深蹲5组5次100kg",
+    "expected_route": "local",
+    "expected_actions": [
+      {
+        "name": "杠铃深蹲",
+        "sets": 5,
+        "group_type": {
+          "normal": 5
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "standard_local-03",
+    "category": "standard_local",
+    "input": "传统硬拉3组5次120kg",
+    "expected_route": "local",
+    "expected_actions": [
+      {
+        "name": "传统硬拉",
+        "sets": 3,
+        "group_type": {
+          "normal": 3
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "standard_local-04",
+    "category": "standard_local",
+    "input": "高位下拉4组10次45kg",
+    "expected_route": "local",
+    "expected_actions": [
+      {
+        "name": "高位下拉",
+        "sets": 4,
+        "group_type": {
+          "normal": 4
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "standard_local-05",
+    "category": "standard_local",
+    "input": "坐姿划船4组12次40kg",
+    "expected_route": "local",
+    "expected_actions": [
+      {
+        "name": "坐姿划船",
+        "sets": 4,
+        "group_type": {
+          "normal": 4
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "standard_local-06",
+    "category": "standard_local",
+    "input": "杠铃肩上推举4组6次35kg",
+    "expected_route": "local",
+    "expected_actions": [
+      {
+        "name": "杠铃肩上推举",
+        "sets": 4,
+        "group_type": {
+          "normal": 4
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "standard_local-07",
+    "category": "standard_local",
+    "input": "腿举机4组10次140kg",
+    "expected_route": "local",
+    "expected_actions": [
+      {
+        "name": "腿举机",
+        "sets": 4,
+        "group_type": {
+          "normal": 4
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "standard_local-08",
+    "category": "standard_local",
+    "input": "罗马尼亚硬拉3组8次70kg",
+    "expected_route": "local",
+    "expected_actions": [
+      {
+        "name": "罗马尼亚硬拉",
+        "sets": 3,
+        "group_type": {
+          "normal": 3
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "standard_local-09",
+    "category": "standard_local",
+    "input": "哑铃侧平举3组15次8kg",
+    "expected_route": "local",
+    "expected_actions": [
+      {
+        "name": "哑铃侧平举",
+        "sets": 3,
+        "group_type": {
+          "normal": 3
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "standard_local-10",
+    "category": "standard_local",
+    "input": "引体向上4组6次",
+    "expected_route": "local",
+    "expected_actions": [
+      {
+        "name": "引体向上",
+        "sets": 4,
+        "group_type": {
+          "normal": 4
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "colloquial_clean-01",
+    "category": "colloquial_clean",
+    "input": "我飞鸟五组",
+    "expected_route": "local",
+    "expected_actions": [
+      {
+        "name": "飞鸟",
+        "sets": 5,
+        "group_type": {
+          "normal": 5
+        },
+        "allow_pending": true
+      }
+    ]
+  },
+  {
+    "id": "colloquial_clean-02",
+    "category": "colloquial_clean",
+    "input": "我今天卧推四组八个60公斤",
+    "expected_route": "local",
+    "expected_actions": [
+      {
+        "name": "杠铃卧推",
+        "sets": 4,
+        "group_type": {
+          "normal": 4
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "colloquial_clean-03",
+    "category": "colloquial_clean",
+    "input": "做高位下拉呀4组",
+    "expected_route": "local",
+    "expected_actions": [
+      {
+        "name": "高位下拉",
+        "sets": 4,
+        "group_type": {
+          "normal": 4
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "colloquial_clean-04",
+    "category": "colloquial_clean",
+    "input": "帮我安排下坐姿划船，来个三组十二下",
+    "expected_route": "local",
+    "expected_actions": [
+      {
+        "name": "坐姿划船",
+        "sets": 3,
+        "group_type": {
+          "normal": 3
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "colloquial_clean-05",
+    "category": "colloquial_clean",
+    "input": "今天练硬拉，三组五次100kg哈",
+    "expected_route": "local",
+    "expected_actions": [
+      {
+        "name": "硬拉",
+        "sets": 3,
+        "group_type": {
+          "normal": 3
+        },
+        "allow_pending": true
+      }
+    ]
+  },
+  {
+    "id": "colloquial_clean-06",
+    "category": "colloquial_clean",
+    "input": "我想做深蹲四组，每组八个",
+    "expected_route": "local",
+    "expected_actions": [
+      {
+        "name": "杠铃深蹲",
+        "sets": 4,
+        "group_type": {
+          "normal": 4
+        },
+        "allow_pending": true
+      }
+    ]
+  },
+  {
+    "id": "colloquial_clean-07",
+    "category": "colloquial_clean",
+    "input": "然后再来个腿举机，五组十次",
+    "expected_route": "local",
+    "expected_actions": [
+      {
+        "name": "腿举机",
+        "sets": 5,
+        "group_type": {
+          "normal": 5
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "colloquial_clean-08",
+    "category": "colloquial_clean",
+    "input": "哑铃侧平举做三组就行，每组十五下",
+    "expected_route": "local",
+    "expected_actions": [
+      {
+        "name": "哑铃侧平举",
+        "sets": 3,
+        "group_type": {
+          "normal": 3
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "colloquial_clean-09",
+    "category": "colloquial_clean",
+    "input": "帮我记一下引体向上，4组6个",
+    "expected_route": "local",
+    "expected_actions": [
+      {
+        "name": "引体向上",
+        "sets": 4,
+        "group_type": {
+          "normal": 4
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "colloquial_clean-10",
+    "category": "colloquial_clean",
+    "input": "胸推机来四组十次吧",
+    "expected_route": "local",
+    "expected_actions": [
+      {
+        "name": "胸推机",
+        "sets": 4,
+        "group_type": {
+          "normal": 4
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "complex_dify-01",
+    "category": "complex_dify",
+    "input": "今天训练安排：杠铃卧推先热身2组，20kg做12次、40kg做8次；正式组4组，每组6次，60kg。组间休息2分钟。",
+    "expected_route": "dify",
+    "expected_actions": [
+      {
+        "name": "杠铃卧推",
+        "sets": 6,
+        "group_type": {
+          "warmup": 2,
+          "normal": 4
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "complex_dify-02",
+    "category": "complex_dify",
+    "input": "教练笔记：深蹲热身3组（空杆10次、40kg 8次、60kg 5次），随后正式深蹲4组×5次，重量100kg；最后腹压练习2组。",
+    "expected_route": "dify",
+    "expected_actions": [
+      {
+        "name": "深蹲",
+        "sets": 7,
+        "group_type": {
+          "warmup": 3,
+          "normal": 4
+        },
+        "allow_pending": true
+      },
+      {
+        "name": "腹压练习",
+        "sets": 2,
+        "group_type": {
+          "normal": 2
+        },
+        "allow_pending": true
+      }
+    ]
+  },
+  {
+    "id": "complex_dify-03",
+    "category": "complex_dify",
+    "input": "小红书收藏计划：高位下拉热身1组20kg×15，正式4组×10，工作重量50kg；坐姿划船3组12次45kg；组间歇90秒",
+    "expected_route": "dify",
+    "expected_actions": [
+      {
+        "name": "高位下拉",
+        "sets": 5,
+        "group_type": {
+          "warmup": 1,
+          "normal": 4
+        },
+        "allow_pending": false
+      },
+      {
+        "name": "坐姿划船",
+        "sets": 3,
+        "group_type": {
+          "normal": 3
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "complex_dify-04",
+    "category": "complex_dify",
+    "input": "卧推递增热身：空杆15下，40公斤10下，55公斤6下。正式卧推3组，每组5次，70公斤。接着绳索下压3组12次，20kg。",
+    "expected_route": "dify",
+    "expected_actions": [
+      {
+        "name": "卧推",
+        "sets": 4,
+        "group_type": {
+          "warmup": 1,
+          "normal": 3
+        },
+        "allow_pending": true
+      },
+      {
+        "name": "绳索下压",
+        "sets": 3,
+        "group_type": {
+          "normal": 3
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "complex_dify-05",
+    "category": "complex_dify",
+    "input": "训练日记：腿举机先轻重量热身2组各15次（60kg、90kg），正式4组8次180kg。腿弯举3组12次35kg。",
+    "expected_route": "dify",
+    "expected_actions": [
+      {
+        "name": "腿举机",
+        "sets": 6,
+        "group_type": {
+          "warmup": 2,
+          "normal": 4
+        },
+        "allow_pending": false
+      },
+      {
+        "name": "腿弯举",
+        "sets": 3,
+        "group_type": {
+          "normal": 3
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "complex_dify-06",
+    "category": "complex_dify",
+    "input": "教练安排：硬拉热身2组，40kg×8、70kg×5；正式工作组3组×4次，110kg。然后罗马尼亚硬拉3组8次，70kg。",
+    "expected_route": "dify",
+    "expected_actions": [
+      {
+        "name": "硬拉",
+        "sets": 5,
+        "group_type": {
+          "warmup": 2,
+          "normal": 3
+        },
+        "allow_pending": true
+      },
+      {
+        "name": "罗马尼亚硬拉",
+        "sets": 3,
+        "group_type": {
+          "normal": 3
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "complex_dify-07",
+    "category": "complex_dify",
+    "input": "上肢计划：哑铃卧推热身2组（每手8kg×12、每手14kg×8），正式4组×10次，每手22kg；侧平举3组15次，每手7kg。",
+    "expected_route": "dify",
+    "expected_actions": [
+      {
+        "name": "哑铃卧推",
+        "sets": 6,
+        "group_type": {
+          "warmup": 2,
+          "normal": 4
+        },
+        "allow_pending": false
+      },
+      {
+        "name": "侧平举",
+        "sets": 3,
+        "group_type": {
+          "normal": 3
+        },
+        "allow_pending": true
+      }
+    ]
+  },
+  {
+    "id": "complex_dify-08",
+    "category": "complex_dify",
+    "input": "复制的训练计划：肩推先热身2组，空杆12次、25kg 8次。正式杠铃肩上推举4组6次，40kg；反向飞鸟3组12次，6kg。",
+    "expected_route": "dify",
+    "expected_actions": [
+      {
+        "name": "杠铃肩上推举",
+        "sets": 6,
+        "group_type": {
+          "warmup": 2,
+          "normal": 4
+        },
+        "allow_pending": false
+      },
+      {
+        "name": "反向飞鸟",
+        "sets": 3,
+        "group_type": {
+          "normal": 3
+        },
+        "allow_pending": true
+      }
+    ]
+  },
+  {
+    "id": "complex_dify-09",
+    "category": "complex_dify",
+    "input": "今天练背：辅助引体向上热身1组，辅助重量40kg做10次；正式辅助引体向上4组×8次，辅助重量25kg。再做直臂下压3组12次30kg。",
+    "expected_route": "dify",
+    "expected_actions": [
+      {
+        "name": "辅助引体向上",
+        "sets": 5,
+        "group_type": {
+          "warmup": 1,
+          "normal": 4
+        },
+        "allow_pending": false
+      },
+      {
+        "name": "直臂下压",
+        "sets": 3,
+        "group_type": {
+          "normal": 3
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "complex_dify-10",
+    "category": "complex_dify",
+    "input": "教练笔记整理：胸推机热身2组，每组12次，轻重量；正式胸推机4组×8次，65kg。夹胸飞鸟3组×12次，15kg。每个动作休息90秒。",
+    "expected_route": "dify",
+    "expected_actions": [
+      {
+        "name": "胸推机",
+        "sets": 6,
+        "group_type": {
+          "warmup": 2,
+          "normal": 4
+        },
+        "allow_pending": false
+      },
+      {
+        "name": "夹胸飞鸟",
+        "sets": 3,
+        "group_type": {
+          "normal": 3
+        },
+        "allow_pending": true
+      }
+    ]
+  },
+  {
+    "id": "valid_custom-01",
+    "category": "valid_custom",
+    "input": "龙门架反向飞鸟4组12次",
+    "expected_route": "dify",
+    "expected_actions": [
+      {
+        "name": "龙门架反向飞鸟",
+        "sets": 4,
+        "group_type": {
+          "normal": 4
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "valid_custom-02",
+    "category": "valid_custom",
+    "input": "单臂哑铃划船4组10次",
+    "expected_route": "dify",
+    "expected_actions": [
+      {
+        "name": "单臂哑铃划船",
+        "sets": 4,
+        "group_type": {
+          "normal": 4
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "valid_custom-03",
+    "category": "valid_custom",
+    "input": "绳索面拉3组15次",
+    "expected_route": "dify",
+    "expected_actions": [
+      {
+        "name": "绳索面拉",
+        "sets": 3,
+        "group_type": {
+          "normal": 3
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "valid_custom-04",
+    "category": "valid_custom",
+    "input": "史密斯机保加利亚分腿蹲3组10次",
+    "expected_route": "dify",
+    "expected_actions": [
+      {
+        "name": "史密斯机保加利亚分腿蹲",
+        "sets": 3,
+        "group_type": {
+          "normal": 3
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "valid_custom-05",
+    "category": "valid_custom",
+    "input": "单臂绳索侧平举3组12次",
+    "expected_route": "dify",
+    "expected_actions": [
+      {
+        "name": "单臂绳索侧平举",
+        "sets": 3,
+        "group_type": {
+          "normal": 3
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "valid_custom-06",
+    "category": "valid_custom",
+    "input": "胸托哑铃划船4组8次",
+    "expected_route": "dify",
+    "expected_actions": [
+      {
+        "name": "胸托哑铃划船",
+        "sets": 4,
+        "group_type": {
+          "normal": 4
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "valid_custom-07",
+    "category": "valid_custom",
+    "input": "跪姿绳索卷腹3组15次",
+    "expected_route": "dify",
+    "expected_actions": [
+      {
+        "name": "跪姿绳索卷腹",
+        "sets": 3,
+        "group_type": {
+          "normal": 3
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "valid_custom-08",
+    "category": "valid_custom",
+    "input": "地雷管单臂推举3组10次",
+    "expected_route": "dify",
+    "expected_actions": [
+      {
+        "name": "地雷管单臂推举",
+        "sets": 3,
+        "group_type": {
+          "normal": 3
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "valid_custom-09",
+    "category": "valid_custom",
+    "input": "单腿坐姿腿弯举3组12次",
+    "expected_route": "dify",
+    "expected_actions": [
+      {
+        "name": "单腿坐姿腿弯举",
+        "sets": 3,
+        "group_type": {
+          "normal": 3
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "valid_custom-10",
+    "category": "valid_custom",
+    "input": "窄距反握高位下拉4组10次",
+    "expected_route": "dify",
+    "expected_actions": [
+      {
+        "name": "窄距反握高位下拉",
+        "sets": 4,
+        "group_type": {
+          "normal": 4
+        },
+        "allow_pending": false
+      }
+    ]
+  },
+  {
+    "id": "semantic_reject-01",
+    "category": "semantic_reject",
+    "input": "我明天坐飞机去上海，帮我看看航班",
+    "expected_route": "reject",
+    "expected_actions": []
+  },
+  {
+    "id": "semantic_reject-02",
+    "category": "semantic_reject",
+    "input": "明天吃火锅要买哪些菜",
+    "expected_route": "reject",
+    "expected_actions": []
+  },
+  {
+    "id": "semantic_reject-03",
+    "category": "semantic_reject",
+    "input": "帮我写一封请假邮件",
+    "expected_route": "reject",
+    "expected_actions": []
+  },
+  {
+    "id": "semantic_reject-04",
+    "category": "semantic_reject",
+    "input": "今天下雨，周末去哪里玩",
+    "expected_route": "reject",
+    "expected_actions": []
+  },
+  {
+    "id": "semantic_reject-05",
+    "category": "semantic_reject",
+    "input": "给我推荐一部科幻电影",
+    "expected_route": "reject",
+    "expected_actions": []
+  },
+  {
+    "id": "semantic_reject-06",
+    "category": "semantic_reject",
+    "input": "我想买一台新手机，预算五千",
+    "expected_route": "reject",
+    "expected_actions": []
+  },
+  {
+    "id": "semantic_reject-07",
+    "category": "semantic_reject",
+    "input": "帮我安排明天的会议",
+    "expected_route": "reject",
+    "expected_actions": []
+  },
+  {
+    "id": "semantic_reject-08",
+    "category": "semantic_reject",
+    "input": "这个数学题怎么解：2x+3=7",
+    "expected_route": "reject",
+    "expected_actions": []
+  },
+  {
+    "id": "semantic_reject-09",
+    "category": "semantic_reject",
+    "input": "昨晚睡眠不好，今天喝什么咖啡",
+    "expected_route": "reject",
+    "expected_actions": []
+  },
+  {
+    "id": "semantic_reject-10",
+    "category": "semantic_reject",
+    "input": "帮我翻译这段英文说明书",
+    "expected_route": "reject",
+    "expected_actions": []
+  }
+]
